@@ -1,0 +1,14 @@
+# Arquivos do H2 Database
+*.mv.db
+*.trace.db
+
+# Pasta 'target' do Maven
+/target/
+
+# Logs
+*.log
+
+# Configurações de IDE
+.idea/
+.vscode/
+*.iml

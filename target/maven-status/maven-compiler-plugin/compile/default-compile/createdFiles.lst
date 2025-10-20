@@ -1,0 +1,4 @@
+com\exemplo\todoapi\web\TaskController.class
+com\exemplo\todoapi\model\Task.class
+com\exemplo\todoapi\repo\TaskRepository.class
+com\exemplo\todoapi\TodoApiApplication.class
